@@ -1,0 +1,8 @@
+--- Validation Summary ---
+Total issues: 2272
+By severity:
+  INFO: 2272
+By validator:
+  dandi: 2272
+By standard:
+  DANDI-LAYOUT: 2272
